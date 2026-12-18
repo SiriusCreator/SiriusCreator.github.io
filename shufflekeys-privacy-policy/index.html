@@ -151,8 +151,8 @@
         permission, so it cannot connect to any server. You can confirm this in
         <em>Settings › Apps › ShuffleKeys › Permissions</em>.</li>
     <li><strong>iOS:</strong> the keyboard does not ask for “Full Access”. Without Full
-        Access, iOS blocks the keyboard from all network access. We recommend leaving Full
-        Access turned off. ShuffleKeys does not need it.</li>
+        Access, iOS blocks the keyboard from all network access. ShuffleKeys does not need
+        it and never asks for it.</li>
   </ul>
 
   <h2>4. Information stored on your device</h2>
@@ -187,6 +187,13 @@
     that other apps cannot read.
   </p>
 
+  <h3>Setup check</h3>
+  <p>
+    To guide you through setup, the app checks on your device whether the ShuffleKeys
+    keyboard has been turned on. This check happens only on your device, and its result is
+    never stored or sent anywhere.
+  </p>
+
   <h3>Device backups</h3>
   <p>
     If you have turned on your phone’s own backup (Google backup on Android, iCloud
@@ -197,10 +204,17 @@
 
   <h2>5. App ratings</h2>
   <p>
-    The app may occasionally ask whether you would like to rate it. If you choose
-    “Rate now”, the rating window is provided by Google Play or the Apple App Store. Your
-    rating and any review are handled by Google or Apple under their own privacy policies.
-    We do not receive any personal information from this process inside the app.
+    The app may occasionally invite you to rate it.
+  </p>
+  <ul>
+    <li><strong>Android:</strong> the app first asks whether you would like to rate it.
+        If you choose “Rate now”, Google Play’s own rating window is shown.</li>
+    <li><strong>iPhone and iPad:</strong> Apple’s own rating window is shown, and iOS
+        decides whether and when it appears.</li>
+  </ul>
+  <p>
+    Your rating and any review are handled by Google or Apple under their own privacy
+    policies. We do not receive any personal information from this process.
   </p>
 
   <h2>6. What we do not do</h2>
@@ -208,6 +222,8 @@
     <li>We do not collect personal information such as your name, email, contacts,
         location, photos or device identifiers.</li>
     <li>We do not use advertising, analytics, crash reporting or tracking services.</li>
+    <li>We do not use the advertising ID, and the Android app explicitly removes that
+        permission.</li>
     <li>We do not sell, rent or share data with anyone, because we have no data to share.</li>
     <li>We do not require an account or login.</li>
   </ul>
