@@ -1,175 +1,249 @@
-<!DOCTYPE html> 
-<html lang="en"> 
-<head> 
-    <meta charset="UTF-8"> 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Privacy Policy - Passport Photo Maker</title> 
-    <style> 
-        :root { 
-            --bg-color: #f5f5f7; 
-            --card-bg: #ffffff; 
-            --text-main: #1d1d1f; 
-            --text-muted: #86868b; 
-            --accent: #0066cc; 
-            --border: #e5e5ea; 
-        } 
-         
-        body { 
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
-            line-height: 1.6; 
-            color: var(--text-main); 
-            background-color: var(--bg-color); 
-            margin: 0; 
-            padding: 40px 20px; 
-            -webkit-font-smoothing: antialiased; 
-        } 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShuffleKeys - Support – RubyByte</title>
+  <meta name="description" content="Help and support for ShuffleKeys: Anti-Spy Keyboard by RubyByte. Setup, FAQ, troubleshooting and contact.">
+  <link rel="canonical" href="https://rubybyte.com/shufflekeys-support/">
+  <style>
+    :root {
+      --blue: #2563EB;
+      --blue-dark: #1E40AF;
+      --ink: #1B1B1F;
+      --muted: #5F6370;
+      --line: #E3E6EE;
+      --soft: #F3F6FD;
+      --ok: #16A34A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    header {
+      background: linear-gradient(135deg, #3B82F6 0%, var(--blue) 55%, var(--blue-dark) 100%);
+      color: #fff;
+      padding: 56px 20px 48px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .logo {
+      width: 52px; height: 52px; border-radius: 14px; background: #fff;
+      display: grid; place-items: center; box-shadow: 0 6px 0 #C9D3EC;
+    }
+    .brand span { font-weight: 700; font-size: 20px; }
+    h1 { font-size: 36px; line-height: 1.2; margin: 0 0 10px; }
+    header p { margin: 0; opacity: .9; }
+    main { padding: 40px 20px 64px; }
+    h2 {
+      font-size: 22px; margin: 44px 0 10px; padding-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 18px; margin: 24px 0 6px; }
+    p, li { color: #2B2E36; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--blue); }
+    .summary {
+      background: var(--soft); border: 1px solid #D9E3FB; border-radius: 16px;
+      padding: 22px 24px; margin-top: 8px;
+    }
+    .summary h2 { border: 0; margin: 0 0 8px; padding: 0; font-size: 20px; }
+    .summary ul { list-style: none; padding: 0; margin: 0; }
+    .summary li { padding-left: 30px; position: relative; margin: 10px 0; }
+    .summary li::before {
+      content: "✓"; position: absolute; left: 0; top: 0;
+      width: 22px; height: 22px; border-radius: 50%; background: var(--ok); color: #fff;
+      font-size: 13px; font-weight: 700; display: grid; place-items: center; margin-top: 3px;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15.5px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--soft); font-weight: 600; }
+    .note { color: var(--muted); font-size: 15px; }
+    footer {
+      border-top: 1px solid var(--line); padding: 24px 20px; color: var(--muted);
+      font-size: 14px; text-align: center;
+    }
+    .contact { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0; }
+    .btn {
+      display: inline-block; background: var(--blue); color: #fff; text-decoration: none;
+      padding: 12px 20px; border-radius: 12px; font-weight: 600;
+    }
+    .btn.secondary { background: var(--soft); color: var(--blue); border: 1px solid #D9E3FB; }
+    details { border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p, details ol, details ul { margin: 10px 0 2px; }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      h1 { font-size: 28px; }
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      td { border: 0; padding: 4px 0; }
+      tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+      td:first-child { font-weight: 600; }
+    }
+  </style>
+</head>
+<body>
 
-        .container { 
-            max-width: 720px; 
-            margin: 0 auto; 
-            background-color: var(--card-bg); 
-            padding: 50px 60px; 
-            border-radius: 12px; 
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); 
-        } 
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <!-- shuffle arrows -->
+        <svg width="30" height="24" viewBox="0 0 30 24" fill="none" stroke="#2563EB"
+             stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 18h4c6 0 8-12 14-12h4"/>
+          <path d="M2 6h4c6 0 8 12 14 12h4"/>
+          <path d="M23 2l5 4-5 4" fill="#2563EB"/>
+          <path d="M23 14l5 4-5 4" fill="#2563EB"/>
+        </svg>
+      </div>
+      <span>ShuffleKeys</span>
+    </div>
+    <h1>Support</h1>
+    <p>ShuffleKeys: Anti-Spy Keyboard · by RubyByte (Anjan Khand)</p>
+    <p>Help, answers and contact for ShuffleKeys</p>
+  </div>
+</header>
 
-        @media (max-width: 600px) { 
-            .container { 
-                padding: 30px 20px; 
-            } 
-        } 
+<main class="wrap">
 
-        h1 { 
-            font-size: 32px; 
-            font-weight: 700; 
-            text-align: center; 
-            margin-top: 0; 
-            margin-bottom: 10px; 
-            letter-spacing: -0.5px; 
-        } 
+  <section class="summary">
+    <h2>Need help?</h2>
+    <p style="margin:0 0 6px">Email us and we will reply as soon as we can, usually within 2 working days.</p>
+    <div class="contact">
+      <a class="btn" href="mailto:siriuscreator999@gmail.com?subject=ShuffleKeys%20support">Email support</a>
+      <a class="btn secondary" href="mailto:siriuscreator999@gmail.com?subject=ShuffleKeys%20feedback">Send feedback</a>
+    </div>
+    <p class="note" style="margin:0">siriuscreator999@gmail.com · Please include your phone model and system version
+      (Android or iOS). Never send us passwords or PINs.</p>
+  </section>
 
-        .last-updated { 
-            text-align: center; 
-            color: var(--text-muted); 
-            font-size: 14px; 
-            margin-bottom: 40px; 
-            padding-bottom: 30px; 
-            border-bottom: 1px solid var(--border); 
-        } 
+  <h2>About the app</h2>
+  <p>
+    <strong>ShuffleKeys: Anti-Spy Keyboard</strong> lets you move every key wherever you
+    want, or shuffle the keys with one tap, so cameras, screen recordings and AI can’t guess
+    what you type from your finger positions. It has no internet access and keeps no record
+    of your typing.
+  </p>
 
-        h2 { 
-            font-size: 22px; 
-            font-weight: 600; 
-            margin-top: 40px; 
-            margin-bottom: 16px; 
-            letter-spacing: -0.3px; 
-        } 
+  <h2>Getting started</h2>
+  <h3>Android</h3>
+  <ol>
+    <li>Open ShuffleKeys and tap <strong>Turn on ShuffleKeys</strong>.</li>
+    <li>Switch ShuffleKeys on in the list and tap OK. Android shows a standard warning for
+        every keyboard – ShuffleKeys has no internet access, so it cannot send anything.</li>
+    <li>Back in the app, tap <strong>Choose</strong> and pick ShuffleKeys.</li>
+  </ol>
+  <h3>iPhone and iPad</h3>
+  <ol>
+    <li>Open ShuffleKeys and tap <strong>Open Settings</strong>.</li>
+    <li>Tap <strong>Keyboards</strong> and turn on <strong>ShuffleKeys</strong>.</li>
+    <li>In any app, hold the <strong>🌐 globe key</strong> on the keyboard and pick ShuffleKeys.</li>
+  </ol>
 
-        h3 { 
-            font-size: 18px; 
-            font-weight: 600; 
-            margin-top: 24px; 
-            margin-bottom: 12px; 
-        } 
+  <h2>Frequently asked questions</h2>
 
-        p { 
-            margin-top: 0; 
-            margin-bottom: 16px; 
-            font-size: 15px; 
-            color: #333336; 
-        } 
+  <details>
+    <summary>How do I shuffle the keys?</summary>
+    <p>Tap the <strong>🔀 shuffle key</strong>. The keys jump to random places. Hold 🔀 for half a
+       second to put them back. Shift, Delete and Enter never move.</p>
+  </details>
 
-        ul { 
-            margin-top: 0; 
-            margin-bottom: 16px; 
-            padding-left: 20px; 
-            font-size: 15px; 
-            color: #333336; 
-        } 
+  <details>
+    <summary>How do I move a key to a different place?</summary>
+    <p>Open ShuffleKeys › ⚙️ Settings › <strong>Customize layout</strong>. Hold a key and drag
+       it onto another key to swap them, or tap a key to edit, resize or move it. Changes apply
+       to your keyboard instantly.</p>
+  </details>
 
-        li { 
-            margin-bottom: 8px; 
-        } 
+  <details>
+    <summary>Why doesn’t ShuffleKeys appear in password fields on iPhone?</summary>
+    <p>For security, iPhone always uses Apple’s own keyboard in password fields and phone
+       number fields. This is an iOS rule for every keyboard app. ShuffleKeys works in all
+       normal text boxes, and in PIN and code boxes.</p>
+  </details>
 
-        a { 
-            color: var(--accent); 
-            text-decoration: none; 
-        } 
+  <details>
+    <summary>Is my typing private?</summary>
+    <p>Yes. ShuffleKeys has no internet access (on iPhone it never asks for Full Access),
+       saves nothing you type, and has no ads, analytics or tracking. Read the
+       <a href="https://rubybyte.com/shufflekeys-privacy-policy/">privacy policy</a>.</p>
+  </details>
 
-        a:hover { 
-            text-decoration: underline; 
-        } 
-    </style> 
-</head> 
-<body> 
- 
-    <div class="container"> 
-        <h1>Privacy Policy</h1> 
-        <div class="last-updated">Last Updated: September 24, 2026</div> 
+  <details>
+    <summary>How do I get the PIN pad with shuffled numbers?</summary>
+    <p>It opens automatically in PIN and code boxes. To use it in every number box, turn on
+       <strong>Treat every number field as a PIN</strong> in Settings › Privacy &amp; security.</p>
+  </details>
 
-        <p>Anjan Khand built the Passport Photo Maker app as a Freemium app (offering both free core functionality and optional premium access plans, including a 3-Day Pass, Yearly Subscription, and one-time Lifetime Access). This SERVICE is provided by Anjan Khand and is intended for use as is.</p> 
+  <details>
+    <summary>Can I see the 🔀 tutorial again?</summary>
+    <p>Yes: ⚙️ Settings › Help › <strong>Show the 🔀 tutorial again</strong>, then tap a text box.</p>
+  </details>
 
-        <p>This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decides to use my Service.</p> 
+  <details>
+    <summary>Does ShuffleKeys cost anything?</summary>
+    <p>No. ShuffleKeys is free, with no ads and no in-app purchases.</p>
+  </details>
 
-        <p>If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.</p> 
+  <h2>Troubleshooting</h2>
 
-        <h2>Information Collection and Use</h2> 
-        <p>For a better experience while using our Service, we collect minimal data required to operate the app. We do not require or collect your name, email address, or phone number:</p> 
+  <details>
+    <summary>The keyboard doesn’t appear</summary>
+    <ul>
+      <li>Check that ShuffleKeys is turned on: Android – Settings › System › Keyboard;
+          iPhone – Settings › ShuffleKeys › Keyboards.</li>
+      <li>Switch to it: Android – the keyboard button in the navigation bar; iPhone – hold 🌐.</li>
+      <li>Restart the app you are typing in, or restart your phone.</li>
+    </ul>
+  </details>
 
-        <h3>1. Anonymous Authentication</h3> 
-        <p>Our app utilizes anonymous login functionality. When you use the app, an anonymous unique identifier (UID) is automatically generated to manage your session and save your app preferences. We do not collect, request, or store your name, email address, or personal profile details.</p> 
+  <details>
+    <summary>My layout or colours changed back</summary>
+    <p>Open ShuffleKeys once so it can save your settings, then switch keyboards away and back.
+       If you reinstalled the app, settings start fresh unless your phone restored a backup.</p>
+  </details>
 
-        <h3>2. Image Processing & Camera Access</h3> 
-        <p>The core functionality of Passport Photo Maker requires access to your device's camera and photo gallery.</p> 
-        <ul> 
-            <li><strong>Offline Face Detection:</strong> We use your photos for face detection offline locally using Google ML Kit. We do not use your photos for facial recognition, AI training, or any purpose other than rendering the background removal service you requested.</li> 
-            <li><strong>Third-Party Processing:</strong> To provide our background removal feature, the specific photos you choose to edit are transmitted via API to a third-party service provider (<strong>remove.bg</strong>). Please note that these images are processed by remove.bg according to their own privacy standards and data retention policies.</li> 
-        </ul> 
+  <details>
+    <summary>The keyboard looks too big or too small</summary>
+    <p>Go to ⚙️ Settings › <strong>Theme &amp; feel</strong> and adjust the key height, text size
+       and spacing.</p>
+  </details>
 
-        <h3>3. In-App Purchases, Subscriptions & RevenueCat</h3> 
-        <p>We offer premium features through optional purchase plans, which include short-term passes (3-Day Access), recurring auto-renewable plans (Yearly Subscription), and non-consumable one-time unlocks (Lifetime Access).</p> 
-        <p>All payment transactions and billing are handled directly and securely by the respective app stores (Apple App Store or Google Play Store). We do not collect, process, or store your credit card details, banking credentials, or billing addresses on our servers.</p> 
-        <p>To manage in-app purchases, validate store receipts, grant feature entitlements, and handle subscription states seamlessly across your devices, we utilize a third-party service called <strong>RevenueCat</strong>. RevenueCat processes anonymous device identifiers (App User IDs), purchase timestamps, transaction receipts, product identifiers, and active entitlement statuses. No personal identifiers (such as your actual name or email address) are shared with or processed by RevenueCat.</p> 
-        <p><strong>Managing and Canceling Subscriptions:</strong> Auto-renewable subscriptions (such as 3-Day or Yearly plans) automatically renew unless auto-renew is turned off at least 24 hours before the end of the current billing period. You can manage, view, or cancel your active subscriptions at any time through your device's account settings (Apple ID Settings or Google Play Store Subscriptions).</p> 
+  <details>
+    <summary>Something else isn’t working</summary>
+    <p>Email <a href="mailto:siriuscreator999@gmail.com?subject=ShuffleKeys%20support">siriuscreator999@gmail.com</a>
+       with your phone model, system version and what happened. Screenshots of the app
+       (not of anything private you typed) help a lot.</p>
+  </details>
 
-        <h2>Third-Party Services</h2> 
-        <p>The app does use third-party services that may collect information used to identify your device, process your images, validate purchases, or facilitate services. Links to the privacy policies of third-party service providers used by the app:</p> 
-        <ul> 
-            <li><a href="https://www.apple.com/legal/privacy/" target="_blank">Apple App Store</a> / <a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a> (For payment processing)</li> 
-            <li><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat</a> (For subscription and in-app purchase management)</li> 
-            <li><a href="https://www.remove.bg/privacy" target="_blank">remove.bg (Kaleido AI GmbH)</a> (For background removal API)</li> 
-            <li><a href="https://supabase.com/privacy" target="_blank">Supabase</a> (For anonymous backend session handling)</li> 
-            <li><a href="https://firebase.google.com/policies/analytics" target="_blank">Firebase Analytics</a></li> 
-            <li><a href="https://firebase.google.com/terms/crashlytics" target="_blank">Firebase Crashlytics</a></li> 
-            <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">AdMob</a> (If applicable for free users)</li> 
-        </ul> 
+  <h2>Privacy and terms</h2>
+  <ul>
+    <li><a href="https://rubybyte.com/shufflekeys-privacy-policy/">Privacy policy</a></li>
+    <li><a href="https://rubybyte.com/shufflekeys-terms-services/">Terms of service</a></li>
+  </ul>
 
-        <h2>Log Data</h2> 
-        <p>I want to inform you that whenever you use my Service, in case of an error in the app, I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other technical statistics.</p> 
+  <h2>Feedback</h2>
+  <p>
+    Ideas for new layouts, themes or features? We’d love to hear them –
+    <a href="mailto:siriuscreator999@gmail.com?subject=ShuffleKeys%20feedback">send us your feedback</a>.
+    If you enjoy ShuffleKeys, a rating on Google Play or the App Store helps a lot.
+  </p>
 
-        <h2>Cookies</h2> 
-        <p>Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device’s internal memory.</p> 
-        <p>This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.</p> 
+</main>
 
-        <h2>Data Deletion & Anonymous Accounts</h2> 
-        <p>Because we use anonymous authentication and do not collect personal identifiers like email addresses, your app data is linked solely to an anonymous identifier on your device. You can clear your app data or uninstall the app to reset or delete local anonymous session data, or contact us at the support email provided below if you have specific data requests.</p> 
+<footer>
+  © 2026 RubyByte · Anjan Khand · ShuffleKeys: Anti-Spy Keyboard ·
+  <a href="https://rubybyte.com/shufflekeys-privacy-policy/">Privacy</a> ·
+  <a href="https://rubybyte.com/shufflekeys-terms-services/">Terms</a>
+</footer>
 
-        <h2>Security</h2> 
-        <p>I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.</p> 
-
-        <h2>Links to Other Sites</h2> 
-        <p>This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p> 
-
-        <h2>Children’s Privacy</h2> 
-        <p>These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.</p> 
-
-        <h2>Changes to This Privacy Policy</h2> 
-        <p>I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.</p> 
-        <p>This policy is effective as of <strong>September 24, 2026</strong>.</p> 
-
-        <h2>Contact Us</h2> 
-        <p>If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at <strong><a href="mailto:siriuscreator999@gmail.com">siriuscreator999@gmail.com</a></strong>.</p> 
-    </div> 
-
-</body> 
+</body>
 </html>
